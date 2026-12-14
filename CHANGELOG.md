@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.10 — 2026-12-14
+
+### Product
+
+- Administrator Dashboard: GitHub / JED / Demo hubs and support note
+  (same pattern as DevArt Support / Rating)
+
+### Packaging
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository renamed to `devartgr/devart-consent` — update server,
+  changelog, and info URLs updated
+
 ## 1.1.9 — 2026-11-26
 
 Major stability, security, and tooling release for Joomla 6 production sites.
