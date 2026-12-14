@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devartconsent</element>
+        <type>package</type>
+        <version>1.1.10</version>
+        <addition>
+            <item>Administrator Dashboard GitHub, JED and Demo hubs with support note</item>
+        </addition>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devartgr/devart-consent; update server, changelog and info URLs updated</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartconsent package only</item>
+            <item>Safe update from the public 1.1.9 release</item>
+        </note>
+    </changelog>
+
 
         <changelog>
         <element>pkg_devartconsent</element>
