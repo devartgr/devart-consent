@@ -1,11 +1,11 @@
-# DevArt Consent for Joomla
+# DevArt Consent
 
-Professional GDPR consent management package for Joomla 6, designed for municipalities, organizations, publishers, agencies, business websites, and high-traffic production environments behind full-page cache or Cloudflare.
+Consent management package for Joomla 6: privacy banner, third-party script/embed blocking, and visitor consent controls. Built for municipalities, organizations, publishers, agencies, business websites, and high-traffic sites behind full-page cache or Cloudflare.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.9-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.1.10-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -13,7 +13,7 @@ Professional GDPR consent management package for Joomla 6, designed for municipa
 
 DevArt Consent is a modern Joomla 6 consent layer built for managing privacy banners, blocking third-party scripts and embeds, and applying visitor consent on production websites without breaking page cache.
 
-The extension is designed for environments where performance, cache compatibility, GDPR correctness, administrator usability, and predictable updates are essential.
+The extension is designed for environments where performance, cache compatibility, administrator usability, and predictable updates are essential. It helps operators present consent choices and block configured third-party tags until consent is granted; it does not make a site GDPR compliant by itself.
 
 DevArt Consent supports:
 
@@ -32,9 +32,20 @@ The package includes a component, a system plugin, and an optional registry clea
 
 ---
 
+## Version 1.1.10
+
+DevArt Consent 1.1.10 is the recommended stable release for Joomla 6 production sites.
+
+### Version 1.1.10 Highlights
+
+- Relicensed to `GPL-3.0-or-later` with full GPL-3.0 text in every package ZIP
+- GitHub repository renamed to `devartgr/devart-consent` (update server / changelog / info URLs)
+- Administrator Dashboard GitHub / JED / Demo hubs and support note
+- Safe update from the public `1.1.9` release
+
 ## Version 1.1.9
 
-DevArt Consent 1.1.9 is the recommended stable release for Joomla 6 production sites.
+DevArt Consent 1.1.9 was the previous stable release for Joomla 6 production sites.
 
 ### Version 1.1.9 Highlights
 
@@ -410,7 +421,7 @@ Optional:
 
 1. Download the latest package:
 
-   `pkg_devartconsent_v1.1.9.zip`
+   `pkg_devartconsent_v1.1.10.zip`
 
 2. Open the Joomla administrator.
 
@@ -440,7 +451,7 @@ DevArt Consent uses the standard Joomla update system.
 
 Update server:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-consent/main/update.xml`
+`https://raw.githubusercontent.com/devartgr/devart-consent/main/update.xml`
 
 Before updating a production website:
 
@@ -452,27 +463,7 @@ Before updating a production website:
 - Purge CDN or reverse-proxy cache after policy version changes
 - Complete `qa/csp-verification.md` if CSP nonces are enabled
 
-Version 1.1.9 is a safe update from the public `1.1.8` release, and from earlier `1.1.x` / `1.0.x` packages.
-
----
-
-## Download
-
-Latest release:
-
-`pkg_devartconsent_v1.1.9.zip`
-
-GitHub releases:
-
-https://github.com/devartgr/joomla-devart-consent/releases
-
-Direct download:
-
-https://github.com/devartgr/joomla-devart-consent/releases/download/v1.1.9/pkg_devartconsent_v1.1.9.zip
-
-SHA-256:
-
-`dfb127c64111c981fc05f0d50e701d648536be31fc8976a53f1d688da21b96cc`
+Version 1.1.10 is a safe update from the public `1.1.9` release, and from earlier `1.1.x` / `1.0.x` packages.
 
 ---
 
@@ -480,7 +471,7 @@ SHA-256:
 
 Project repository:
 
-https://github.com/devartgr/joomla-devart-consent
+https://github.com/devartgr/devart-consent
 
 Additional documentation in the repository:
 
@@ -512,7 +503,7 @@ Do not include passwords, private keys, access tokens, or other sensitive inform
 
 ## License
 
-DevArt Consent is released under the GNU General Public License version 3 or later.
+DevArt Consent is released under **GPL-3.0-or-later** (GNU General Public License version 3 or later).
 
 See the included license file for complete licensing information.
 
@@ -523,3 +514,6 @@ See the included license file for complete licensing information.
 **Kostas Stathopoulos — DevArt**
 
 Website: https://devart.gr
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.
