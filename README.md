@@ -4,7 +4,7 @@ Consent management package for Joomla 6: privacy banner, third-party script/embe
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.10-orange)
+![Release](https://img.shields.io/badge/Version-1.1.11-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -32,9 +32,22 @@ The package includes a component, a system plugin, and an optional registry clea
 
 ---
 
+## Version 1.1.11
+
+DevArt Consent 1.1.11 is the recommended stable release for Joomla 6 production sites.
+
+### Version 1.1.11 Highlights
+
+- Stricter consent-marker skip (empty / pseudo markers no longer disable blocking)
+- Bounded unclosed-iframe fallback; article between malformed and closed iframes preserved
+- Marketing `srcset` / `picture`/`source` blocking with in-place source restore
+- Provider-aware `srcdoc` (nested resource tags only; plain-text URLs untouched)
+- Dashboard Options button below all hub rows
+- Safe update from the public `1.1.10` release
+
 ## Version 1.1.10
 
-DevArt Consent 1.1.10 is the recommended stable release for Joomla 6 production sites.
+DevArt Consent 1.1.10 added Dashboard hubs and GPL-3.0 packaging updates.
 
 ### Version 1.1.10 Highlights
 
@@ -421,7 +434,7 @@ Optional:
 
 1. Download the latest package:
 
-   `pkg_devartconsent_v1.1.10.zip`
+   `pkg_devartconsent_v1.1.11.zip`
 
 2. Open the Joomla administrator.
 
@@ -463,7 +476,7 @@ Before updating a production website:
 - Purge CDN or reverse-proxy cache after policy version changes
 - Complete `qa/csp-verification.md` if CSP nonces are enabled
 
-Version 1.1.10 is a safe update from the public `1.1.9` release, and from earlier `1.1.x` / `1.0.x` packages.
+Version 1.1.11 is a safe update from the public `1.1.10` release, and from earlier `1.1.x` / `1.0.x` packages.
 
 ---
 

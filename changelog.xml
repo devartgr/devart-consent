@@ -3,6 +3,28 @@
     <changelog>
         <element>pkg_devartconsent</element>
         <type>package</type>
+        <version>1.1.11</version>
+        <fix>
+            <item>Stricter consent-marker skip so empty or pseudo data-devart-consent markers no longer disable blocking</item>
+            <item>Media skip only for real placeholders (span/div/source with data-devart-consent-embed and data-html)</item>
+            <item>Closed iframe matching does not cross a later iframe opening; bounded unclosed fallback</item>
+            <item>Raw-text mask protects source and srcset inside script and textarea</item>
+            <item>Marketing pixel detection for img and picture/source srcset with host fast-path</item>
+            <item>Marketing source tags stay inert inside picture and restore on the same node</item>
+            <item>Provider-aware srcdoc detection via nested resource-loading tags only</item>
+            <item>Dashboard Options button moved below all hub rows</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartconsent package only</item>
+            <item>Safe update from the public 1.1.10 release</item>
+            <item>Behavior change: hand-written empty or pseudo consent markers no longer skip blocking</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartconsent</element>
+        <type>package</type>
         <version>1.1.10</version>
         <addition>
             <item>Administrator Dashboard GitHub, JED and Demo hubs with support note</item>
@@ -18,6 +40,8 @@
             <item>Safe update from the public 1.1.9 release</item>
         </note>
     </changelog>
+
+
 
 
         <changelog>

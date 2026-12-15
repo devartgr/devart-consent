@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.1.11 — 2026-12-15
+
+### Blocking engine
+
+- Stricter consent-marker skip: executable scripts with empty / forged markers
+  are blocked; media skip only recognises real placeholders (`span`/`div`/
+  inert `source` with both `data-devart-consent-embed` and `data-html`)
+- Closed-iframe matching does not cross a later `<iframe` opening; bounded
+  opening-tag fallback covers malformed/unclosed iframes without swallowing
+  the following article
+- Raw-text mask also protects `<source>` / `srcset` inside `script` / `textarea`
+- Marketing pixel detection reads `srcset` / `data-srcset` on `img` and
+  `picture`/`source` (image-specific candidates + host fast-path)
+- Provider-aware `srcdoc` detection via nested resource-loading tags only
+  (plain-text URLs and hyperlink `href` do not match); nested documents are
+  still never restored client-side
+- Marketing `<source>` stays inside `<picture>` (inert in place); client
+  restores attributes on the same node; safe http(s) `srcset` on `img`/`source`
+
+### Product
+
+- Administrator Dashboard: Options button moved below all hub rows
+
+### Documentation
+
+- Documented uncovered embed vectors (`object` / `embed` / SVG foreignObject /
+  `data:` iframes) and srcdoc restore limits in `docs/limitations.md`
+
 ## 1.1.10 — 2026-12-14
 
 ### Product
